@@ -1,0 +1,82 @@
+<mxfile host="65bd71144e">
+    <diagram id="9vV5DZ549LIDQuV7nGVe" name="ページ-1">
+        <mxGraphModel dx="1767" dy="801" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="XyIcv5vOs4cxN4J3C2Fg-1" edge="1" parent="1" style="endArrow=none;html=1;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="40" y="210" as="sourcePoint"/>
+                        <mxPoint x="1203.9591388313138" y="210" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="XyIcv5vOs4cxN4J3C2Fg-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="課題・期限付き予定を登録" vertex="1">
+                    <mxGeometry height="60" width="80" x="40" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="XyIcv5vOs4cxN4J3C2Fg-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="課題や期限のあるものを受け取り、&lt;div&gt;管理するスケジュールプログラム&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="30" width="250" x="30" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="XyIcv5vOs4cxN4J3C2Fg-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="記録された順番に保存する" vertex="1">
+                    <mxGeometry height="60" width="80" x="160" y="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="XyIcv5vOs4cxN4J3C2Fg-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="リストで表示する" vertex="1">
+                    <mxGeometry height="60" width="80" x="400" y="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="XyIcv5vOs4cxN4J3C2Fg-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="直接入力" vertex="1">
+                    <mxGeometry height="60" width="80" x="40" y="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="XyIcv5vOs4cxN4J3C2Fg-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="タグや日付の情報を加えて保存" vertex="1">
+                    <mxGeometry height="60" width="80" x="160" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="XyIcv5vOs4cxN4J3C2Fg-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="1件まで保存" vertex="1">
+                    <mxGeometry height="60" width="80" x="280" y="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="XyIcv5vOs4cxN4J3C2Fg-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="リストを見る" vertex="1">
+                    <mxGeometry height="60" width="80" x="520" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="XyIcv5vOs4cxN4J3C2Fg-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="チェックをつける" vertex="1">
+                    <mxGeometry height="60" width="80" x="640" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="XyIcv5vOs4cxN4J3C2Fg-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="リスト内作業を完了する" vertex="1">
+                    <mxGeometry height="60" width="80" x="640" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="jv7hTzLO8cGLt8lwbxkk-1" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;gradientColor=#ea6b66;" value="ウォーキングスケルトン" vertex="1">
+                    <mxGeometry height="80" width="120" x="-100" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="jv7hTzLO8cGLt8lwbxkk-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="スクリーン&lt;div&gt;ショット&lt;div&gt;から取得&lt;/div&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="80" x="40" y="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="jv7hTzLO8cGLt8lwbxkk-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="BlackBoard&lt;div&gt;から自動取得&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="80" x="40" y="460" as="geometry"/>
+                </mxCell>
+                <mxCell id="YkX1CNEzdC-KOg9OZzSQ-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="複数保存する" vertex="1">
+                    <mxGeometry height="60" width="80" x="280" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="YkX1CNEzdC-KOg9OZzSQ-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="予定の内容を消す" vertex="1">
+                    <mxGeometry height="60" width="80" x="760" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="YkX1CNEzdC-KOg9OZzSQ-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="予定が入る" vertex="1">
+                    <mxGeometry height="60" width="80" x="40" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="YkX1CNEzdC-KOg9OZzSQ-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="予定を削除" vertex="1">
+                    <mxGeometry height="60" width="80" x="760" y="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="YkX1CNEzdC-KOg9OZzSQ-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="チェックして一定期間経過していた予定を消す" vertex="1">
+                    <mxGeometry height="60" width="80" x="760" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="YkX1CNEzdC-KOg9OZzSQ-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="チェックした予定を別ファイルに移動" vertex="1">
+                    <mxGeometry height="60" width="80" x="640" y="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="YkX1CNEzdC-KOg9OZzSQ-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="予定の実行" vertex="1">
+                    <mxGeometry height="60" width="80" x="520" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="YkX1CNEzdC-KOg9OZzSQ-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="リストを整理" vertex="1">
+                    <mxGeometry height="60" width="80" x="760" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="_NowGnG_EVBc6kVzDLyL-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="リストで表示する" vertex="1">
+                    <mxGeometry height="60" width="80" x="400" y="300" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
